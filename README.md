@@ -1,8 +1,6 @@
 ### Hi there 👋
 
----
+Senior SWE at [Harness](https://harness.io), working on Cloud & AI Cost Management.
+Maintainer of [LNReader](https://github.com/lnreader/lnreader), a Light Novel Reader for Android.
+Always in the middle of something half-built.
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=rajarsheechatterjee&count_private=true&theme=tokyonight" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anuraghazra&layout=compact&theme=tokyonight" />
-</p>
